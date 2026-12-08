@@ -1,5 +1,11 @@
-def add(a , b):
-    return a + b
+def add(a, b):
+    try:
+        return float(a) + float(b)
+    except ValueError:
+        return "Ошибка: введены не числа"
 
 def subtract(a, b):
-    return a - b
+    try:
+        return float(a) - float(b)
+    except ValueError:
+        return "Ошибка: введены не числа"
